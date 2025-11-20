@@ -1,0 +1,219 @@
+/* Contenedor principal de la aplicación */
+.app-container {
+  min-height: 100vh;
+  transition: all 0.3s ease;
+  padding: 0;
+  margin: 0;
+}
+
+/* Tema Claro */
+.app-container.light {
+  background-color: #fef6f3;
+  color: #5a5a5a;
+}
+
+.app-container.light header {
+  background-color: #fff;
+  color: #5a5a5a;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  border-bottom: 1px solid #f0e5e0;
+}
+
+.app-container.light .card {
+  background: #fff;
+  color: #5a5a5a;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  border: 1px solid #f0e5e0;
+}
+
+.app-container.light .hero-section h1 {
+  color: #d4a5a5;
+}
+
+.app-container.light .subtitle {
+  color: #8a8a8a;
+}
+
+.app-container.light button {
+  background-color: #f9e4e1;
+  color: #d4a5a5;
+  border: none;
+}
+
+.app-container.light button:hover {
+  background-color: #f5d5d0;
+  transform: translateY(-1px);
+}
+
+.app-container.light .footer {
+  background-color: transparent;
+  color: #8a8a8a;
+}
+
+/* Tema Oscuro */
+.app-container.dark {
+  background-color: #2a2d3a;
+  color: #d4d4d4;
+}
+
+.app-container.dark header {
+  background-color: #33374a;
+  color: #d4d4d4;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+  border-bottom: 1px solid #3f4458;
+}
+
+.app-container.dark .card {
+  background: #33374a;
+  color: #d4d4d4;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  border: 1px solid #3f4458;
+}
+
+.app-container.dark .hero-section h1 {
+  color: #c9b8d4;
+}
+
+.app-container.dark .subtitle {
+  color: #a8a8a8;
+}
+
+.app-container.dark button {
+  background-color: #4a4e66;
+  color: #c9b8d4;
+  border: none;
+}
+
+.app-container.dark button:hover {
+  background-color: #555a73;
+  transform: translateY(-1px);
+}
+
+.app-container.dark .footer {
+  background-color: transparent;
+  color: #a8a8a8;
+}
+
+/* Estilos del Header */
+header {
+  padding: 1.2rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+header h2 {
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: 500;
+  letter-spacing: -0.5px;
+}
+
+/* Estilos de botón */
+button {
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+/* Contenido principal */
+.main-content {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* Sección hero */
+.hero-section {
+  text-align: center;
+  padding: 3rem 1rem;
+  margin-bottom: 2rem;
+}
+
+.hero-section h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  font-weight: 400;
+  letter-spacing: -1px;
+  transition: all 0.3s ease;
+}
+
+.subtitle {
+  font-size: 1rem;
+  margin-top: 0.5rem;
+  font-weight: 300;
+  transition: all 0.3s ease;
+}
+
+/* Sección de contenido */
+.content-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+/* Cards */
+.card {
+  padding: 2rem;
+  border-radius: 12px;
+  transition: all 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+.card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.8rem;
+  margin-top: 0;
+  font-weight: 400;
+}
+
+.card p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 0;
+  font-weight: 300;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 1.5rem;
+  margin-top: 2rem;
+  transition: all 0.3s ease;
+}
+
+.footer p {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 300;
+}
+
+.footer strong {
+  font-weight: 400;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }
+
+  .hero-section h1 {
+    font-size: 2.5rem;
+  }
+
+  .content-section {
+    grid-template-columns: 1fr;
+  }
+}
