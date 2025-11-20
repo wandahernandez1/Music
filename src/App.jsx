@@ -34,7 +34,7 @@ function AppContent() {
 
         <footer className="footer">
           <p>
-            © 2025 Music App - Tema actual:{" "}
+            © 2025 Music App - Tema actual
             <strong>{theme === "light" ? "Claro " : "Oscuro "}</strong>
           </p>
         </footer>
